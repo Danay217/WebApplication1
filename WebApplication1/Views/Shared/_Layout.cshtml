@@ -1,0 +1,190 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Sona Hotel</title>
+
+    <!-- ===== CSS ===== -->
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/font-awesome.min.css" />
+    <link rel="stylesheet" href="~/css/nice-select.css" />
+    <link rel="stylesheet" href="~/css/magnific-popup.css" />
+    <link rel="stylesheet" href="~/css/slicknav.min.css" />
+    <link rel="stylesheet" href="~/css/owl.carousel.min.css" />
+    <link rel="stylesheet" href="~/css/style.css" />
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="header-section">
+        <div class="top-nav">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="tn-left">
+                            <ul>
+                                <li><i class="fa fa-phone"></i> (12) 345 67890</li>
+                                <li><i class="fa fa-envelope"></i> info.colorlib@gmail.com</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="tn-right">
+                            <div class="top-social">
+                                <a href="#"><i class="fa fa-facebook"></i></a>
+                                <a href="#"><i class="fa fa-twitter"></i></a>
+                                <a href="#"><i class="fa fa-tripadvisor"></i></a>
+                                <a href="#"><i class="fa fa-instagram"></i></a>
+                            </div>
+                            <a href="#" class="bk-btn">Забронировать сейчас</a>
+                            <div class="language-option">
+                                <img src="~/img/flag.jpg" alt="">
+                                <span>RU <i class="fa fa-angle-down"></i></span>
+                                <div class="flag-dropdown">
+                                    <ul>
+                                        <li><a href="#">EN</a></li>
+                                        <li><a href="#">RU</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-2">
+                        <div class="logo">
+                            <a asp-controller="Home" asp-action="Index">
+                                <img src="~/img/logo.png" alt="Sona">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-10">
+                        <div class="nav-menu">
+                            <nav class="mainmenu">
+                                <ul>
+                                    <li class="active"><a asp-controller="Home" asp-action="Index">Дом</a></li>
+                                    <li><a href="#">Комнаты</a></li>
+                                    <!-- ИСПРАВЛЕННАЯ РАБОЧАЯ ССЫЛКА -->
+                                    <li><a asp-controller="Home" asp-action="AboutUs">О нас</a></li>
+                                    <li><a href="#">Страницы</a></li>
+                                    <li><a href="#">Новости</a></li>
+                                    <li><a href="#">Контакт</a></li>
+                                </ul>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main role="main">
+        @RenderBody()
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="footer-text">
+                <div class="row">
+                    <div class="col-lg-4">
+                        <div class="ft-about">
+                            <div class="logo">
+                                <a href="#"><img src="~/img/footer-logo.png" alt="Sona"></a>
+                            </div>
+                            <p>Мы вдохновляем и охватываем миллионы путешественников через 90 местных сайтов.</p>
+                            <div class="fa-social">
+                                <a href="#"><i class="fa fa-facebook"></i></a>
+                                <a href="#"><i class="fa fa-twitter"></i></a>
+                                <a href="#"><i class="fa fa-tripadvisor"></i></a>
+                                <a href="#"><i class="fa fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="ft-contact">
+                            <h6>Связаться с нами</h6>
+                            <ul>
+                                <li>(12) 345 67890</li>
+                                <li>info.colorlib@gmail.com</li>
+                                <li>856 Cordia Extension Apt. 356, Лейк, США</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="ft-newslatter">
+                            <h6>Новый последний</h6>
+                            <p>Получайте последние обновления и предложения.</p>
+                            <form action="#" class="fn-form">
+                                <input type="text" placeholder="Электронная почта">
+                                <button type="submit"><i class="fa fa-send"></i></button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="copyright-option">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-7">
+                        <ul>
+                            <li><a href="#">Контакт</a></li>
+                            <li><a href="#">Условия эксплуатации</a></li>
+                            <li><a href="#">Конфиденциальность</a></li>
+                            <li><a href="#">Экологическая политика</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-5 text-right">
+                        <p>Авторские права © 2025 Все права защищены | Шаблон <a href="https://colorlib.com">Colorlib</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== JS ===== -->
+    <script src="~/js/jquery-3.3.1.min.js"></script>
+    <script src="~/js/bootstrap.min.js"></script>
+    <script src="~/js/jquery.magnific-popup.min.js"></script>
+    <script src="~/js/jquery.nice-select.min.js"></script>
+    <script src="~/js/jquery-ui.min.js"></script>
+    <script src="~/js/jquery.slicknav.js"></script>
+    <script src="~/js/owl.carousel.min.js"></script>
+    <script src="~/js/main.js"></script>
+
+    <!-- FIX ДЛЯ МЕНЮ: Принудительное выполнение навигации по ссылке "О нас" -->
+    <script>
+        $(document).ready(function() {
+            // Ищем ссылку "О нас" по атрибуту href, который генерируется Tag Helper'ом
+            var aboutUsLink = $('a[href*="/Home/AboutUs"]');
+
+            if (aboutUsLink.length) {
+                // Добавляем обработчик клика, который принудительно перенаправляет
+                aboutUsLink.on('click', function(e) {
+                    // Используем setTimeout(..., 0), чтобы дать возможность
+                    // любым другим обработчикам (например, SlickNav) завершиться,
+                    // а затем принудительно перейти по ссылке.
+                    if (window.location.pathname.toLowerCase() !== $(this).attr('href').toLowerCase()) {
+                        e.preventDefault();
+                        setTimeout(() => {
+                            window.location.href = $(this).attr('href');
+                        }, 0);
+                    }
+                });
+            }
+        });
+    </script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
+
